@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Cafetero: El Arte del Café Colombiano</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Portal Interactivo de Divulgación Cafetera</h1>
+        <p>Descubre por qué el café de Colombia es considerado de los mejores del mundo.</p>
+        <img src="img/cafe-home.jpg" alt="Cafe Colombiano">
+        <nav class="menu-principal">
+            <button class="btn-nav activo" onclick="mostrarSeccion('home', this)">Home</button>
+             <button class="btn-nav activo" onclick="mostrarSeccion('tipos', this)">Tipos de Cafe</button>
+              <button class="btn-nav activo" onclick="mostrarSeccion('regiones', this)">Regiones</button>
+               <button class="btn-nav activo" onclick="mostrarSeccion('notas', this)">Notas de Sabor</button>
+                <button class="btn-nav activo" onclick="mostrarSeccion('metodos', this)">Metodos de preparacion</button>
+
+        </nav>
+    </header>
+
+    <main>
+        <!--SECCION 1 - HOME-->
+        <section id="home" class="seccion-contenido activa">
+            <h2>Bienvenido, conozca un poco de nuestro cafe</h2>
+            <p>Explora nuestra guia interactiva para conocer desde el cultivo en las montañas 
+                andinas, hasta la taza perfecta en tu mesa. Selecciona cualquiera de las secciones superiores
+                para comenzar el recorrido</p>
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <div class="flex">
+                        <img src="img/Arabica.png" class="img-radius">
+                        <div class="tarjeta color-ligth-brown" >
+                            <h3>100% Arabica</h3>
+                            <p>Colombia produce exclusivamente cafe arabica lavado, reconocido mundialmente por su suavidad y aroma.</p>
+                            <h3>Cosecha Manual</h3>
+                            <p>Cada pepa de cafe madura es recolectada a mano grano por grano para garantizar la maxima calidad en la taza.</p>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+        <!--SECCION 2 - TIPOS DE CAFE-->
+        <section id="tipos" class="seccion-contenido">
+            <h2>Variedades y Tipos de Cafe</h2>
+            <p>Conoce las principales variedades cultivadas en el territorio colombiano:</p>
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <h3>Castillo</h3>
+                    <div class="flex">
+                        <img style="width: 50%;" src="img/castillo.PNG" class="img-radius">
+                        <div class="tarjeta color-ligth-brown">
+                            <h3>Descripción</h3>
+                            <p>Variedad desarollada por Cenicafe, resistente a la roya y con un perfil balanceado, aroma intenso y acidez media.</p>  
+                        </div>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <h3>Caturra</h3>
+                    <div class="flex">
+                        <img style="width: 50%;" src="img/caturra.PNG" class="img-radius">
+                        <div class="tarjeta color-ligth-brown">
+                            <h3>Descripción</h3>
+                            <p>Mutacion natural del Borbon. Produce tazas con buena dulzura, cuerpo medio y notas citricas agradables.</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <h3>Borbon Rosado</h3>
+                    <div class="flex">
+                        <img style="width: 50%;" src="img/bourbon.PNG" class="img-radius">
+                        <div class="tarjeta color-ligth-brown">
+                            <h3>Descripción</h3>
+                            <p>Variedades exoticas de alta calidad con perfiles florales complejos, notas a jazmin, durazno y miel.</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        
+        <!-- SECCION 3 - REGIONES-->
+        <section id="regiones" class="seccion-contenido">
+            <h2>Regiones Cafeteras de Colombia</h2>
+            <p>La geografia y los microclimas definen la identidad de cada origen:</p>
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <h3>Eje Cafetero (Caldas, Quindio, Risaralda)</h3>
+                    <p>Suelos volcanicos y lluvias constantes. Ofrece tazaz balanceadas con notas a panela, nuez y acidez media.</p>
+                    <br>
+                    <div class="flex">
+                        <img src="img/eje cafetero.PNG" class="img-radius">
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <h3>Huila y Nariño</h3>
+                    <p>Cultivos de gran altura (hasta 2.100 m.s.n.m.) que generan acidez brillante, dulzura alta y notas frutales.</p>
+                    <br>
+                    <div class="flex">
+                        <img src="img/nariño.PNG" class="img-radius">
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <h3>Sierra Nevada de Santa Marta</h3>
+                    <p>Cafe cultivado bajo sombra frente al mar, con cuerpo robusto, baja acidez y notas a chocolate negro.</p>
+                    <br>
+                    <div class="flex">
+                        <img src="img/santa marta.PNG" class="img-radius">
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!--SECCION 4 - NOTAS DE SABOR-->
+        <section id="notas" class="seccion-contenido">
+            <h2>Rueda de notas de sabor</h2>
+            <p>Aprende a identificar los atributos sensoriales en cada sorbo:</p>
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <h3>Frutales y Citricos</h3>
+                    <p>Mandarina, naranja, frutos rojos, maracuya y durazno. Tipicos de cafes lavados de alta montaña.</p>
+                    <br>
+                    <div class="flex">
+                        <img src="img/frutales.PNG" class="img-radius">
+                    </div>
+                </article>
+                
+                <article class="tarjeta">
+                    <h3>Dulces y Achocolatados</h3>
+                    <p>Panela, caramelo, miel, cacao, y almendras tostadas. Aportan redondez y cuerpo a la bebida.</p>
+                    <br>
+                    <div class="flex">
+                        <img style="max-width: 648px;" src="img/chocolate.PNG" class="img-radius">
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Florales y Herbales</h3>
+                    <p>Jazmin, flor de azahar, te negro y caña de azucar. Muy apreciados en cafes especiales de filtro.</p>
+                    <br>
+                    <div class="flex">
+                        <img src="img/florales.PNG" class="img-radius">
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!--SEECION 5 - METODOS DE PREPARACION-->
+        <section id="metodos" class="seccion-contenido">
+            <h2>Metodos de Preparacion</h2>
+            <p>Aprende a extraer lo mejor de cada grano de cafe usando diferentes metodos de preparacion:</p>
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <h3>Filtrado</h3>
+                    <p>Resalta la acidez brillante y las notas florales o citricas mediante una extraccion limpia con filtro de papel.</p>
+                    <br>
+                    <div class="flex">
+                        <img src="img/filtrado.PNG" class="img-radius">
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <h3>Prensa Francesa</h3>
+                    <p>Conserva los aceites naturales de cafe al usar filtro metalico, logrando una bebida con mucho cuerpo y textura .</p>
+                    <br>
+                    <div class="flex">
+                        <img src="img/francesa.PNG" class="img-radius">
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <h3>Greca / Cafetera Tradicional</h3>
+                    <p>Clasica en los hogares colombianos; ofrece una taza aromatica, reconfortante y de sabor tradicional.</p>
+                    <br>
+                    <div class="flex">
+                        <img src="img/greca.PNG" class="img-radius">
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto PSP - Cafe Colombiano</p>
+    </footer>
+
+    <!-- Enlace al archivo de JavaScript -->
+    <script src="cafe.js"></script>
+</body>
+</html>
